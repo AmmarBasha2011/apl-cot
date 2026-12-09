@@ -1,20 +1,20 @@
 {
-  "name": "cot",
-  "package": "cot",
-  "version": "1.0.0",
-  "title": "مكتبة cot — مكتبة COT للغة APL للغة APL",
-  "description": "مكتبة COT للغة APL. كلمات عربية للغة APL تلف حزمة COT.",
-  "entry": "cot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cot"
+ "name": "cot",
+ "package": "cot",
+ "version": "1.0.0",
+ "title": "مكتبة cot للغة APL",
+ "description": "مكتبة COT للغة APL. كلمات عربية للغة APL تلف حزمة COT.",
+ "entry": "cot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cot"
 }
